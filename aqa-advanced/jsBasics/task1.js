@@ -1,0 +1,10 @@
+const string = "string";
+console.log(string);
+const num = 1;
+console.log(num);
+const boolean = true;
+console.log (boolean);
+const data = null;
+console.log (null);
+let smth;
+console.log(smth);
